@@ -840,7 +840,7 @@ fun main() {
 //    println("$e1 $e2 ")
 
 
-//47    val input = Scanner(System.`in`)
+//47   val input = Scanner(System.`in`)
 //    val n = input.nextInt()
 //    val array = IntArray(n)
 //    for (i in 0 until n) {
@@ -895,22 +895,414 @@ fun main() {
 //    }
 //    println(0)
 
-    val input = Scanner(System.`in`)
-    val n = input.nextInt()
-    val array = IntArray(n)
-    for(i in 0 until n) {
-        array[i] = input.nextInt()
-    }
-    val used = IntArray(n + 1)
-    for(i in 0 until n) {
-        val value = array[i]
-        if(value < 1 || value > n || used[value] == 1) {
-            println(i + 1)
-            return
-        }
-        used[value] = 1
-    }
-    println(0)
+
+//50    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val array = IntArray(n)
+//    for(i in 0 until n) {
+//        array[i] = input.nextInt()
+//    }
+//    var count = 0
+//    for(i in 0 until n-1) {
+//       if(array[i] > array[i+1]) {
+//           count++
+//       }
+//    }
+//    println(count)
+
+
+//    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    val b = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    for(i in 0 until n) {
+//        b[i] = input.nextInt()
+//    }
+//    for(i in 0 until n) {
+//        val temp = a[i]
+//        a[i] = b[i]
+//        b[i] = temp
+//    }
+//    for(i in 0 until n) {
+//        print("${a[i]} ")
+//    }
+//    println()
+//    for(i in 0 until n) {
+//        print("${b[i]} ")
+//    }
+
+
+
+//51   val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = IntArray(n) { input.nextInt() }
+//    for(i in 0 until n) {
+//        a[i] = b[i].also {b[i] = a[i] }
+//    }
+//    for(i in a) print("$i")
+//    println()
+//    for(i in b) print("$i")
+
+
+//51    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = a.copyOf()
+//    a[0] = 9
+//    for(i in 0 until n) {
+//        a[i] = b[i].also {b[i] = a[i] }
+//    }
+//    for(i in a) print("$i ")
+//    println()
+//    for(i in b) print("$i ")
+
+
+//52    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = DoubleArray(n)
+//    for(i in 0 until n) {
+//        if(a[i] < 5) {
+//            b[i] = 2.0 * a[i]
+//        }
+//        else {
+//            b[i] = a[i] / 2.0
+//        }
+//    }
+//    for(i in 0 until n) {
+//        println("${b[i]} ")
+//    }
+
+
+
+//53    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = IntArray(n) { input.nextInt() }
+//    var c = IntArray(n)
+//    for(i in 0 until n) {
+//        c[i] = if(a[i] > b[i] ) a[i]
+//        else b[i]
+//    }
+//
+//    for (i in 0 until n) {
+//        print("${c[i]} ")
+//    }
+
+
+//54    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    var bsizee = 0
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//        if(a[i] % 2 == 0) {
+//            bsizee++
+//        }
+//    }
+//    val b = IntArray(bsizee)
+//    var j = 0
+//    for(i in 0 until n) {
+//        if(a[i] % 2 == 0) {
+//            b[j] = a[i]
+//            j++
+//        }
+//    }
+//    println(bsizee)
+//    for(i in 0 until bsizee) {
+//        println(b[i])
+//    }
+
+
+//55    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    var count = 0
+//
+//    for(i in 1 until n step 2) {
+//        count++
+//    }
+//    println(count)
+//    for(i in 1 until n) {
+//        if(i % 2 == 1) {
+//            println(a[i])
+//        }
+//    }
+
+
+//56    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n ) {
+//        a[i] = input.nextInt()
+//    }
+//    var count = 0
+//    for(i in 3 until n step 3) {
+//        count++
+//    }
+//    println(count)
+//    for(i in 3 until n) {
+//        if(i % 3 == 0) {
+//            println(a[i])
+//        }
+//    }
+
+
+//57    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    for(i in 0 until n step 2) {
+//        print("${a[i]} ")
+//    }
+//    for(i in 1 until n step 2) {
+//        print("${a[i]} ")
+//    }
+
+
+//58    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    val b = IntArray(n)
+//    var sum = 0
+//    for(i in 0 until n) {
+//        sum += a[i]
+//        b[i] = sum
+//    }
+//    println(b.joinToString())
+
+
+//59    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    val b = IntArray(n)
+//    var sum = 0
+//    var ans = 0
+//    for(i in 0 until n) {
+//        ans++
+//        sum += a[i]
+//        b[i] = sum / ans
+//    }
+//    println(b.joinToString())
+
+
+//60    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    val b = IntArray(n)
+//    var sum = 0
+//    for(i in n -1 downTo 0) {
+//        sum += a[i]
+//        b[i] = sum
+//    }
+//    println(b.joinToString())
+
+
+//61    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    val b = DoubleArray(n)
+//    var sum = 0.0
+//    for(i in n-1 downTo 0) {
+//        sum += a[i]
+//        b[i] = sum / (n-i)
+//    }
+//    println(b.joinToString())
+
+
+//62    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)
+//    for(i in 0 until n) {
+//        a[i] = input.nextInt()
+//    }
+//    val b = IntArray(n)
+//    val c = IntArray(n)
+//    var countB = 0
+//    var countC = 0
+//    for(i in 0 until n) {
+//        if(a[i] > 0) {
+//            b[countB] = a[i]
+//            countB++
+//        } else if(a[i] < 0) {
+//            c[countC] = a[i]
+//            countC++
+//        }
+//    }
+//    println(countB)
+//    for(i in 0 until countB) {
+//        print("${b[i]} ")
+//    }
+//    println()
+//    println(countC)
+//    for(i in 0 until countC) {
+//        print("${c[i]} ")
+//    }
+
+
+//63    val input = Scanner(System.`in`)
+//    val n = 5
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = IntArray(n) { input.nextInt() }
+//    var c = IntArray(n * 2)
+//    var i = 0
+//    var j = 0
+//    var k = 0
+//    while(i < n && j < n) {
+//        if(a[i] <= b[j]) {
+//            c[k++] = a[i++]
+//        } else {
+//            c[k++] = b[j++]
+//        }
+//    }
+//    while(i < n) {
+//        c[k++] = a[i++]
+//    }
+//    while(j < n) {
+//        c[k++] = b[j++]
+//    }
+//    print(c.joinToString())
+
+
+
+//63    val input = Scanner(System.`in`)
+//    val n = 5
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = IntArray(n) { input.nextInt() }
+//    var c = IntArray(n * 2)
+//    for(i in 0 until n) {
+//        c[i] = a[i]
+//        c[n+ i] = b[i]
+//    }
+//    c.sort()
+//    println(c.joinToString())
+
+
+//64    val input = Scanner(System.`in`)
+//    val n = 5
+//    val a = IntArray(n) { input.nextInt() }
+//    val b = IntArray(n) { input.nextInt() }
+//    val c = IntArray(n) { input.nextInt() }
+//    var d = IntArray(n * 3)
+//    for(i in 0 until n) {
+//        d[i] = a[i]
+//        d[n+ i] = b[i]
+//        d[2*n+i] = c[i]
+//    }
+//    d.sort()
+//    println(d.joinToString())
+
+
+//65    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)  { input.nextInt() }
+//    val k = input.nextInt()
+//    for(i in a.indices) {
+//        if(i == k) continue
+//        a[i] += a[k]
+//    }
+//    a[k] += a[k]
+//    println(a.joinToString())
+
+
+//65    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n)  { input.nextInt() }
+//    val k = input.nextInt()
+//    val ak = a[k]
+//    for(i in a.indices) {
+//        a[i] += ak
+//    }
+//
+//    println(a.joinToString())
+
+
+
+//66    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) { input.nextInt() }
+//    var k = 0
+//    for(i in a.indices) {
+//        if(a[i] % 2 == 0) {
+//            k = i
+//            break
+//        }
+//    }
+//    for(i in a.indices) {
+//        if(a[i] % 2 == 0) {
+//            if(i == k) continue
+//            a[i] += a[k]
+//        }
+//    }
+//    println(a.joinToString())
+
+
+    // six seven
+//    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) {input.nextInt() }
+//    var k = 0
+//    for(i in a.indices) {
+//        if(a[i] % 2 == 1) {
+//            k = i
+//        }
+//    }
+//    for(i in a.indices) {
+//        if(a[i] %2 == 1) {
+//            if(i == k) continue
+//            a[i] += a[k]
+//        }
+//    }
+//    println(a.joinToString())
+
+
+//68    val input = Scanner(System.`in`)
+//    val n = input.nextInt()
+//    val a = IntArray(n) {input.nextInt() }
+//    var minInd = 0
+//    var maxInd = 0
+//    for(i in a.indices) {
+//        if(a[minInd] > a[i]) minInd = i
+//        if(a[maxInd] < a[i]) maxInd = i
+//    }
+//    val temp = a[minInd]
+//    a[minInd] = a[maxInd]
+//    a[maxInd] = temp
+//    println(a.joinToString())
+
+
+
+
+    //как ХАХАХААХХАХ
+
+
+
+
+
+
+
+
 
 
 }

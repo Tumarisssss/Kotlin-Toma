@@ -229,19 +229,18 @@ fun main() {
 //    println("summasi $s")
 
 
-//29    val a = readln().toDouble()
-//    val b = readln().toDouble()
-//
-//    val n = readln().toInt()
-//    var k = (b-a)/n
-//    var last = a
-//    for(i in 1..n ){
-//        last += k
-//        println("1st last $last")
-//        last = i * k + a
-//        println("2nd last $last")
-//
-//    }
+ 29/*    val a = readln().toDouble()
+   val b = readln().toDouble()
+   val n = readln().toInt()
+  var k = (b-a)/n
+  var last = a
+    for(i in 1..n ){
+        last += k
+        println("1st last $last")
+       last = i * k + a
+        println("2nd last $last")*/
+
+    }
 
 
 //30    val a = readln().toDouble()
@@ -394,13 +393,10 @@ fun main() {
 //
 
 
-   val a=5
-    println(a)
 
 
 
 
-}
 
 
 

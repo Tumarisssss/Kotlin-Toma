@@ -208,7 +208,7 @@ fun main() {
 
     //1234 - 4321
 
-//18    var n = readln().toInt()
+//18    var n = readln().toInt()3
 //    var tazaSan = 0
 //    while(n > 0){
 //        val k = n % 10
